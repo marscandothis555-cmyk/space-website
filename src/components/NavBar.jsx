@@ -92,11 +92,12 @@ function NavBar() {
         <button type="button" className="nav-brand" onClick={handleBrandClick}>
           <span className="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="32" cy="32" r="22" fill="currentColor" opacity="0.95" />
-              <path d="M18 20L24 14L26 20L34 18L32 26L40 28L32 32L34 40L26 38L24 44L18 38L10 32L18 28L18 20Z" fill="#07111f" />
+              <circle cx="32" cy="32" r="23" fill="currentColor" opacity="0.95" />
+              <path d="M24 32C24 24.82 29.82 19 37 19C40.74 19 44.1 20.58 46.5 23.1C44.56 22.37 42.37 21.97 40.1 21.97C30.66 21.97 23 29.63 23 39.07C23 41.34 23.41 43.53 24.13 45.47C21.58 43.08 20 39.72 20 36C20 34.61 20.22 33.27 20.62 32H24Z" fill="#07111f" />
+              <path d="M30.4 17.5L31.9 21L35.7 21.3L32.8 23.8L33.7 27.5L30.4 25.5L27.1 27.5L28 23.8L25.1 21.3L28.9 21Z" fill="#07111f" />
             </svg>
           </span>
-          <span>Cosmos Atlas</span>
+          <span>Stellar Dominion</span>
         </button>
         <div className="nav-actions">
           <button

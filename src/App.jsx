@@ -1,11 +1,23 @@
-import { HashRouter, Link, Route, Routes } from 'react-router-dom';
+import { useEffect } from 'react';
+import { HashRouter, Link, Route, Routes, useLocation } from 'react-router-dom';
 import HomePage from './pages/HomePage';
 import TopicPage from './pages/TopicPage';
 import NavBar from './components/NavBar';
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }, [pathname]);
+
+  return null;
+}
+
 function App() {
   return (
     <HashRouter>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/topic/:slug/:itemSlug" element={<TopicPage />} />
