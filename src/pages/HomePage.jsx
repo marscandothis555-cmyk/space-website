@@ -62,7 +62,7 @@ function HomePage() {
         </div>
       </header>
 
-      <main>
+      <main id="main-content">
         <section className="section cards" id="cool-facts">
           <h2>Cool Space Facts</h2>
           <div className="card-grid">

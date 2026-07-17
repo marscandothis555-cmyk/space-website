@@ -1,6 +1,7 @@
-import { HashRouter, Route, Routes } from 'react-router-dom';
+import { HashRouter, Link, Route, Routes } from 'react-router-dom';
 import HomePage from './pages/HomePage';
 import TopicPage from './pages/TopicPage';
+import NavBar from './components/NavBar';
 
 function App() {
   return (
@@ -12,13 +13,17 @@ function App() {
         <Route
           path="*"
           element={
-            <div className="page-shell topic-page">
-              <div className="topic-hero">
-                <p className="eyebrow">Page not found</p>
-                <h1>The page you are looking for is missing.</h1>
-                <p>Return home to explore the astronomy universe.</p>
+            <>
+              <NavBar />
+              <div className="page-shell topic-page">
+                <div className="topic-hero">
+                  <p className="eyebrow">Page not found</p>
+                  <h1>The page you are looking for is missing.</h1>
+                  <p>Return home to explore the astronomy universe.</p>
+                  <Link className="button primary" to="/">Back to home</Link>
+                </div>
               </div>
-            </div>
+            </>
           }
         />
       </Routes>

@@ -41,10 +41,10 @@ function TopicPage() {
           </div>
         </header>
 
-        <main className="topic-content">
+        <main className="topic-content" id="main-content">
           <section className="topic-section">
             <div className="topic-media">
-              <img src={selectedSubtopic.image} alt={selectedSubtopic.title} />
+              <img src={selectedSubtopic.image} alt={selectedSubtopic.title} loading="lazy" />
             </div>
             <h2>Overview</h2>
             <p>{selectedSubtopic.overview}</p>
@@ -86,7 +86,7 @@ function TopicPage() {
         </div>
       </header>
 
-      <main className="topic-content">
+      <main className="topic-content" id="main-content">
         <section className="topic-section">
           <h2>Why it matters</h2>
           <p>{topic.intro}</p>

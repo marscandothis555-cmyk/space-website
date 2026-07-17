@@ -43,7 +43,6 @@ export const topicCatalog = [
         facts: ['Mercury has almost no atmosphere.', 'A day on Mercury lasts about 176 Earth days.', 'It has a large iron core relative to its size.'],
         observing: ['Look for Mercury near the horizon shortly after sunset or before sunrise.', 'The best view is when it is at greatest elongation.'],
         image: 'https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/0KBjnNuhjkc',
       },
       {
         slug: 'venus',
@@ -54,7 +53,6 @@ export const topicCatalog = [
         facts: ['Venus rotates backward compared with most planets.', 'Its surface is hotter than Mercury despite being farther from the Sun.', 'The atmosphere is pressure-cooker dense.'],
         observing: ['Venus is often the brightest object after the Moon.', 'Use binoculars to note its steady brilliance near sunrise or sunset.'],
         image: 'https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/2H2xhdQ9KL4',
       },
       {
         slug: 'mars',
@@ -65,7 +63,6 @@ export const topicCatalog = [
         facts: ['Mars has the largest volcano in the solar system, Olympus Mons.', 'Dust storms can grow large enough to encircle the planet.', 'It has polar ice caps made of water and carbon dioxide.'],
         observing: ['Mars is easiest to see during opposition.', 'A small telescope can reveal a small orange-red disk.'],
         image: 'https://images.unsplash.com/photo-1543722530-d2c3201371b7?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/1A1o8r5s5xk',
       },
       {
         slug: 'jupiter',
@@ -76,7 +73,6 @@ export const topicCatalog = [
         facts: ['Jupiter has at least 95 known moons.', 'The Great Red Spot has raged for centuries.', 'It is mostly hydrogen and helium.'],
         observing: ['Jupiter is visible for much of the year.', 'A small telescope will reveal its moons changing position over hours.'],
         image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/6n3pFFPSlW4',
       },
       {
         slug: 'saturn',
@@ -87,7 +83,6 @@ export const topicCatalog = [
         facts: ['Saturn is less dense than water.', 'Its rings stretch across enormous distances.', 'Titan has a thick atmosphere and lakes of liquid methane.'],
         observing: ['Saturn is a classic telescope target.', 'The rings are best seen when the planet is tilted toward Earth.'],
         image: 'https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/HD0Qx4eI7AE',
       },
       {
         slug: 'uranus',
@@ -98,7 +93,6 @@ export const topicCatalog = [
         facts: ['Uranus is tilted so far it essentially rolls around the Sun.', 'Its atmosphere contains methane.', 'It has many icy moons.'],
         observing: ['Uranus is best observed with binoculars or a telescope.', 'Use a star chart to locate its position each season.'],
         image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/5H1Xvcs3YbA',
       },
       {
         slug: 'neptune',
@@ -109,7 +103,6 @@ export const topicCatalog = [
         facts: ['Neptune has the fastest winds in the solar system.', 'It takes about 165 years to orbit the Sun.', 'Its moon Triton orbits backward.'],
         observing: ['Neptune is a challenge for backyard astronomy but is visible with a telescope.', 'Observing its small disk is often more rewarding than trying to see detail.'],
         image: 'https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/7Fz13fXg4OA',
       },
       {
         slug: 'pluto',
@@ -120,7 +113,6 @@ export const topicCatalog = [
         facts: ['Pluto has a moon named Charon.', 'It has a thin atmosphere that freezes and thaws.', 'It orbits beyond Neptune in the Kuiper Belt.'],
         observing: ['Pluto is very hard to spot without a telescope.', 'It is best appreciated through images from spacecraft rather than visual observation.'],
         image: 'https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/E0Lhx5FgUQY',
       },
     ],
   },
@@ -164,7 +156,6 @@ export const topicCatalog = [
         facts: ['The Sun is about 4.6 billion years old.', 'It fuses hydrogen into helium in its core.', 'It produces solar flares and sunspots.'],
         observing: ['Never look at the Sun directly without proper solar filters.', 'Use eclipse glasses or a solar telescope for safe views.'],
         image: 'https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/2MSXf7D7tqY',
       },
       {
         slug: 'red-giant',
@@ -175,7 +166,6 @@ export const topicCatalog = [
         facts: ['Red giants can become hundreds of times larger than the Sun.', 'They are often found in the later stages of stellar evolution.', 'Some eventually shed their outer layers to form planetary nebulae.'],
         observing: ['Red giants are often visible to the naked eye in the right constellations.', 'Their orange-red color stands out against cooler backgrounds.'],
         image: 'https://images.unsplash.com/photo-1462332420958-a05b1d01f3d2?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/5qFq3L8hS2k',
       },
       {
         slug: 'neutron-star',
@@ -185,8 +175,7 @@ export const topicCatalog = [
           'Neutron stars are incredibly compact remnants left behind after a supernova. They can spin rapidly and beam radiation across space like cosmic lighthouses.',
         facts: ['A neutron star packs more mass than the Sun into a city-sized object.', 'Some spin hundreds of times per second.', 'They are powerful sources of radio and X-ray pulses.'],
         observing: ['Neutron stars are usually discovered through their radiation, not direct sight.', 'Pulsars are the best-known example.'],
-        image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/PsSKCkL3vJo',
+        image: 'https://images-assets.nasa.gov/image/PIA23863/PIA23863~medium.jpg',
       },
       {
         slug: 'binary-star',
@@ -197,7 +186,6 @@ export const topicCatalog = [
         facts: ['Some binaries can eclipse each other from our viewpoint.', 'They can transfer material between stars.', 'Einstein predicted important effects from close binary systems.'],
         observing: ['Many are visible through binoculars or small telescopes.', 'Look for stars that appear as one point but have shifted brightness over time.'],
         image: 'https://images.unsplash.com/photo-1538370965046-79c0d6907d47?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/3zJkeaN4V4Y',
       },
     ],
   },
@@ -241,7 +229,6 @@ export const topicCatalog = [
         facts: ['The Sun sits in one of its spiral arms.', 'The Milky Way is about 100,000 light-years across.', 'It contains a supermassive black hole at the center.'],
         observing: ['The Milky Way is easiest to see from a dark location.', 'Look for the bright band of stars stretching across the sky on moonless nights.'],
         image: 'https://images.unsplash.com/photo-1462331321792-6f6d0f2c5c4b?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/5DoCkP7x3I0',
       },
       {
         slug: 'andromeda',
@@ -252,7 +239,6 @@ export const topicCatalog = [
         facts: ['Andromeda is about 2.5 million light-years away.', 'It contains roughly one trillion stars.', 'Its future collision with the Milky Way will happen billions of years from now.'],
         observing: ['Andromeda is a great target for binoculars or a small telescope.', 'It looks like a fuzzy oval under dark skies.'],
         image: 'https://images.unsplash.com/photo-1524334228333-0f6db1d0fef4?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/4AD7v4d8rLQ',
       },
       {
         slug: 'whirlpool',
@@ -263,7 +249,6 @@ export const topicCatalog = [
         facts: ['It is about 31 million light-years away.', 'Its spiral arms are rich with star formation.', 'It has a nearby companion galaxy that is distorting its shape.'],
         observing: ['A small telescope can show it as a faint glow.', 'Long exposure photography reveals its delicate spiral structure.'],
         image: 'https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/5k1fJdu196A',
       },
     ],
   },
@@ -306,8 +291,7 @@ export const topicCatalog = [
           'The Orion Nebula is one of the most famous star-forming regions in the sky. It glows because newborn stars heat the surrounding gas and dust.',
         facts: ['It is about 1,344 light-years away.', 'It contains thousands of young stars.', 'It is visible with binoculars from dark skies.'],
         observing: ['The Orion Nebula is a classic beginner target.', 'Use binoculars or a small telescope to see its misty glow.'],
-        image: 'https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/6AviDjR9m2E',
+        image: 'https://images-assets.nasa.gov/image/PIA25434/PIA25434~medium.jpg',
       },
       {
         slug: 'crab-nebula',
@@ -317,8 +301,7 @@ export const topicCatalog = [
           'The Crab Nebula is the remains of a supernova seen by Chinese astronomers in 1054 CE. Its structure is rich with filaments and energetic particles.',
         facts: ['The nebula is about 6,500 light-years away.', 'It contains a rapidly spinning pulsar.', 'Its filaments glow with ionized gas.'],
         observing: ['It is a rewarding target in autumn evenings.', 'A telescope is needed to appreciate its structure.'],
-        image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/1bQdLh1_8xA',
+        image: 'https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002159/GSFC_20171208_Archive_e002159~medium.jpg',
       },
       {
         slug: 'eagle-nebula',
@@ -329,7 +312,6 @@ export const topicCatalog = [
         facts: ['It lies about 7,000 light-years away.', 'The pillars are sculpted by intense ultraviolet radiation.', 'It is part of the Serpens Cauda region.'],
         observing: ['The Eagle Nebula is a deep-sky object best captured in photographs.', 'A telescope under dark skies can show a faint haze.'],
         image: 'https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&fit=crop&w=1200&q=80',
-        video: 'https://www.youtube.com/embed/7Xz1uRrL0Ag',
       },
     ],
   },

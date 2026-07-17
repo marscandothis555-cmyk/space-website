@@ -192,6 +192,42 @@ body.theme-light::after {
   color: var(--accent);
 }
 
+.nav-links a.active,
+.nav-links button.active {
+  color: var(--accent);
+  position: relative;
+}
+
+.nav-links a.active::after,
+.nav-links button.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.35rem;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #07111f;
+  font-weight: 700;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
 .menu-toggle,
 .theme-toggle {
   display: inline-flex;
